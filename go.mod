@@ -6,8 +6,8 @@ require (
 	github.com/ProtonMail/go-crypto v1.5.2
 	github.com/getlantern/golog v0.0.0-20190830074920-4ef2e798c2d7
 	github.com/getlantern/systray v1.2.2
-	github.com/go-git/go-git/v5 v5.19.4
-	github.com/wailsapp/wails/v2 v2.17.3
+	github.com/go-git/go-git/v5 v5.19.5
+	github.com/wailsapp/wails/v2 v2.17.4
 	golang.org/x/crypto v0.62.0
 	golang.org/x/net v0.65.0
 	golang.org/x/sys v0.51.0
